@@ -13,12 +13,12 @@ cantidad menor o igual que 0, o retirar más que el saldo, lanza IllegalArgument
     
 Clase de prueba: TestCuenta. Comprueba estos resultados:
 
-Prueba                                                           Resultado esperado
+Prueba||                                                           Resultado esperado
 
-CuentaAhorros con saldo 1000 e interés 3, tras aplicarInteres()  saldo 1030.0
+CuentaAhorros con saldo 1000 e interés 3, tras aplicarInteres()  ||saldo 1030.0
 
-CuentaCorriente con saldo 1000 y sobregiro 500, retirar 1200     saldo -200.0
+CuentaCorriente con saldo 1000 y sobregiro 500, retirar 1200     ||saldo -200.0
 
-Esa misma cuenta, retirar 400 más                                se rechaza (llegaría a -600)
+Esa misma cuenta, retirar 400 más                                ||se rechaza (llegaría a -600)
 
-Cuenta con saldo 100, retirar 150                                IllegalArgumentException
+Cuenta con saldo 100, retirar 150                                ||IllegalArgumentException
